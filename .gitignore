@@ -1,0 +1,57 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Build results
+*/bin/
+*/obj/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Publish output
+publish/
+*.Publish.xml
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuration files that may contain secrets
+appsettings.Development.json
+secrets.json
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Misc
+*.cache
+*.pdb
+*.pid
